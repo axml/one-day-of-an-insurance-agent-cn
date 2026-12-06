@@ -1,0 +1,7 @@
+# 不上传游戏本体文件 / 本地运维脚本 / 构建产物
+*.assets
+*.zip
+__pycache__/
+github_api.py
+过程文件/
+*.ihp.bak

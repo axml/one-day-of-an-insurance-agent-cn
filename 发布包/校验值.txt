@@ -1,0 +1,5 @@
+﻿One Day of an Insurance Agent 汉化补丁 v1.0 · SHA256
+====================================================
+原版 resources.assets : ed29bb15cd6f88cd6ffcbd84ffeed17c275885054baa51cd349dacf3eb3a49b8
+汉化 resources.assets : 19326ec649204b8a344f4595c1ce49ffb6766e2d40e7219d826ed76e28d5e101
+汉化补丁.ihp         : 0b85c3e682d89c5d7cfd140bbeadb651ed104769ad5ccbb31cbdf466ead43a75
