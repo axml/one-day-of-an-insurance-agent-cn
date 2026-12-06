@@ -17,7 +17,7 @@ REPO = 'axml/one-day-of-an-insurance-agent-cn'
 API = 'https://api.github.com'
 HERE = os.path.dirname(os.path.abspath(__file__))
 ARCHIVE = os.path.dirname(HERE)
-ZIP = os.path.join(ARCHIVE, 'GitHub归档', 'OneDayOfAnInsuranceAgent_汉化补丁_v1.0.zip')
+ZIP = os.path.join(ARCHIVE, 'GitHub归档', 'OneDayOfAnInsuranceAgent_CN_Patch_v1.0.zip')
 ASSET_NAME = 'OneDayOfAnInsuranceAgent_CN_Patch_v1.0.zip'
 
 
