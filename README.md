@@ -38,7 +38,7 @@ Steam 游戏 [One Day of an Insurance Agent](https://store.steampowered.com/app/
 
 ### 下载
 
-在 **Releases** 页面下载 `OneDayOfAnInsuranceAgent_汉化补丁_v1.0.zip`，解压后得到：
+在 **Releases** 页面下载 `OneDayOfAnInsuranceAgent_CN_Patch_v1.0.zip`，解压后得到：
 
 ```
 ★一键应用汉化补丁.bat      双击运行
@@ -126,6 +126,7 @@ README.md                       项目说明（本文件）
   add_missing_translations.py   漏翻条目补译
   find_missing_text.py          定位未翻译文本
   verify_and_export.py          回读验收 + 导出对照表
+  publish_release.py            GitHub Release 发布脚本（token 从环境变量读取）
   patch_assets_v7.py            历史版本（已被 v8 取代）
   zh_translations.json          598 条译文表（含 1 个历史占位 key）
   InsuranceAgent_full_terms_597.csv   597 条 EN/RU/中文对照表
